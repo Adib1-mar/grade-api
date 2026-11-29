@@ -17,5 +17,5 @@ jobs:
           python-version: "3.14"
           cache: pip
       - run: pip install -r requirements-dev.txt
-      - run: pytrst -v7
+      - run: pytest -v
       
